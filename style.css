@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f0f0f0; /* simple light background */
+}
+
+/* container */
+.container {
+    background-color: white;
+    padding: 30px 50px;
+    border-radius: 15px;
+    box-shadow: 2px 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* heading */
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* counter number */
+#count {
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #0077cc;
+}
+
+/* buttons */
+button {
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background-color: #005fa3;
+}
+
+/* make buttons a bit smaller on mobile */
+@media (max-width: 500px) {
+    .container {
+        padding: 20px 30px;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    #count {
+        font-size: 3rem;
+    }
+    button {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+}
